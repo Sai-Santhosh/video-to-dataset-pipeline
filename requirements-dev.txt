@@ -1,0 +1,25 @@
+# vtod test requirements
+# ================================
+
+# Testing framework
+pytest==8.0.1
+pytest-cov==4.1.0
+pytest-xdist==3.5.0
+
+# Linting and formatting
+black==23.12.1
+pylint==3.0.3
+mypy==1.8.0
+
+# Type stubs
+types-requests<3
+types-PyYAML==6.0.12.12
+
+# Optional dependencies for testing
+torch
+webvtt-py
+tensorflow
+tensorflow_io
+
+# Whisper transcription (optional)
+whisperx @ git+https://github.com/m-bain/whisperx@main
