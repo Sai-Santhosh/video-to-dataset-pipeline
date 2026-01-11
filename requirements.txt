@@ -11,7 +11,7 @@ requests>=2.27.1,<3
 omegaconf
 
 # CLI and configuration
-fire>=0.4.0,<0.6.0
+fire>=0.4.0,<0.8.0
 
 # Video/Audio processing
 ffmpeg-python
