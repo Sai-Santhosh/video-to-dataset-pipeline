@@ -18,7 +18,7 @@ ffmpeg-python
 yt_dlp
 decord
 # eva-decord  # Use on macOS instead of decord (https://github.com/dmlc/decord/issues/213)
-scenedetect[opencv]==0.6.2
+scenedetect[opencv]==0.6.7.1
 webvtt-py
 
 # PyTorch ecosystem
